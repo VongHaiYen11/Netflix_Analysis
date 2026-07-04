@@ -54,5 +54,12 @@ The dataset used in this project is the **Netflix Movies and TV Shows** dataset,
 - **Visualizations**: Generating intuitive plots to visualize ratings, genres, and countries with the most content.
 - **Word Clouds**: Creating word clouds based on movie and show descriptions.
 
+## 🎯 Key Insights
+- **Content Strategy**: Netflix is heavily focused on Movies (~70%), with a massive surge in content additions between 2016-2019. Furthermore, 75% of Netflix Originals are Movies.
+- **Global Dominance**: While the US is the top producer, the platform is heavily international. India is a massive contributor for Movies, whereas the UK and Japan are the second and third largest producers of TV Shows.
+- **Target Audience**: The content library is skewed towards mature audiences (`TV-MA`, `TV-14`), with `TV-MA` experiencing the most rapid growth since 2016.
+- **Content Format**: Dramas and Comedies are universally popular. Most movies stick to a standard 90-120 minute runtime, and the vast majority of TV shows only last for a single season.
+- **Directors**: Approximately 20% of the content lacks director metadata. Among the identified directors, Jan Suter, Raúl Campos, and Marcus Raboy are the top contributors.
+
 ## 🤝 Contributing
 Feel free to fork this project, open issues, and submit pull requests if you have any ideas to improve the analysis or add new visualizations!
